@@ -29,7 +29,7 @@ export default function Footer() {
           </div>
         </div>
         <p className="mt-8 border-t border-ink/10 pt-6 text-xs text-muted">
-          &copy; {new Date().getFullYear()} Pora Eatery. Built as a PORA Tech Academy capstone project.
+          &copy; {new Date().getFullYear()} Emmanuel Rimamnyang. Built as a PORA Tech Academy capstone project.
         </p>
       </div>
     </footer>
