@@ -60,7 +60,7 @@ export default function Register() {
         </div>
 
         <div>
-          <label className="mb-1 block text-sm font-medium" htmlFor="phone">Phone (optional)</label>
+          <label className="mb-1 block text-sm font-medium" htmlFor="phone">Phone</label>
           <input
             id="phone"
             className="w-full rounded-lg border border-ink/15 px-4 py-2.5 outline-none focus:border-primary"
