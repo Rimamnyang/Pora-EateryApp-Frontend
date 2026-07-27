@@ -8,7 +8,7 @@ A full-stack food ordering platform built as a capstone project at PORA Tech Aca
 
 - Frontend (live app): https://pora-eatery-app-frontend.vercel.app
 - Backend (API base URL):https://pora-eateryapp.onrender.com
-- API Documentation: [YOUR_POSTMAN_COLLECTION_LINK_OR_SWAGGER_URL_HERE]
+- API Documentation: https://emmanuelrimamnyang-4114578.postman.co/workspace/PoraTech~af455dfa-abfb-42fb-8831-7ab3b4b69764/request/56386286-1f61b67f-b3ad-4e4d-90f1-c20d2649d932?action=share&creator=56386286
 - Frontend repository: https://github.com/Rimamnyang/Pora-EateryApp-Frontend.git
 - Backend repository: https://github.com/Rimamnyang/Pora-EateryApp.git
 
